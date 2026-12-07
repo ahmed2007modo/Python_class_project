@@ -1,0 +1,101 @@
+﻿name,age,nationality,position,club,pace,shooting,passing,dribbling,defending,physical,goals,assists,appearances
+Adam Baker,18,Egypt,GK,Manchester City,95,52,51,67,45,59,4,3,10
+Ahmed Lee,25,England,CB,Arsenal,92,72,52,51,35,58,7,16,6
+Alex Silva,32,Spain,RB,Liverpool,90,57,91,94,64,71,7,14,22
+Amir Bennett,21,Germany,LB,Manchester United,55,93,60,94,57,66,8,4,18
+Andre Lewis,28,France,RM,Chelsea,76,51,55,74,36,67,27,11,21
+Antonio Smith,35,Netherlands,LM,Tottenham Hotspur,57,91,79,84,37,69,2,17,23
+Arthur Brown,24,Portugal,CM,Newcastle United,95,84,73,86,42,90,2,1,19
+Benjamin Lopez,31,Brazil,CDM,Aston Villa,73,50,64,56,54,62,14,11,15
+Bilal Taylor,20,Argentina,CAM,West Ham United,78,67,63,92,47,89,21,2,15
+Bruno Costa,27,Italy,ST,Brighton & Hove Albion,89,91,65,60,59,69,8,17,19
+Callum Martin,34,Morocco,CF,Real Madrid,75,94,53,64,82,47,25,10,30
+Carlos Thomas,23,Belgium,RW,Barcelona,72,49,63,86,86,90,10,6,36
+Chris Davies,30,Denmark,LW,Atletico Madrid,80,86,79,59,46,53,7,17,21
+Daniel Meyer,19,Sweden,GK,Girona,92,72,87,75,53,59,4,16,36
+David Walker,26,Norway,CB,Athletic Club,60,93,53,57,39,85,5,13,9
+Diego Diaz,33,Nigeria,RB,Real Sociedad,79,69,88,79,63,61,17,0,12
+Dominic Miller,22,Ghana,LB,Sevilla,89,93,67,91,51,52,9,13,15
+Edwin White,29,Japan,RM,Valencia,84,45,66,82,78,56,16,3,24
+Elias Evans,18,United States,LM,Villarreal,95,77,88,62,39,68,24,5,38
+Emil Mohamed,25,Canada,CM,Real Betis,55,83,70,81,31,52,11,9,20
+Eric Wilson,32,Egypt,CDM,Bayern Munich,58,60,86,55,35,91,15,2,13
+Ethan Fischer,21,England,CAM,Borussia Dortmund,63,87,80,85,40,61,16,13,18
+Felix Murphy,28,Spain,ST,Bayer 04 Leverkusen,89,93,94,62,75,64,12,11,33
+Finn Wright,35,Germany,CF,RB Leipzig,88,73,57,65,44,49,10,0,19
+Gabriel Garcia,24,France,RW,Eintracht Frankfurt,92,59,50,54,75,85,1,7,9
+George Nielsen,31,Netherlands,LW,VfB Stuttgart,57,66,54,82,45,62,21,15,18
+Hugo Young,20,Portugal,GK,Wolfsburg,89,53,86,86,60,60,25,15,31
+Ibrahim Hassan,27,Brazil,CB,Borussia Monchengladbach,67,51,56,92,57,67,13,13,34
+Ivan Novak,34,Argentina,RB,Freiburg,58,88,91,91,36,48,12,10,11
+Jack Zhang,23,Italy,LB,Hoffenheim,70,57,62,84,58,53,13,5,22
+Jacob Hernandez,30,Morocco,RM,Inter,84,60,54,78,81,80,3,1,5
+Jamal Okafor,19,Belgium,LM,AC Milan,60,93,65,60,56,76,15,6,30
+James Zimmer,26,Denmark,CM,Juventus,58,55,74,50,54,61,25,14,23
+Jamie Ivanov,33,Sweden,CDM,Napoli,82,89,85,92,75,76,4,6,23
+Javier Parker,22,Norway,CAM,Roma,68,48,87,84,33,92,10,1,8
+Joel Moreau,29,Nigeria,ST,Lazio,92,75,82,83,40,48,16,2,16
+Jonas Jackson,18,Ghana,CF,Atalanta,59,83,54,93,85,60,12,3,20
+Jordan Petrov,25,Japan,RW,Fiorentina,92,83,52,89,35,71,21,18,38
+Jose Dubois,32,United States,LW,Bologna,75,61,63,92,75,65,7,8,30
+Julian Johnson,21,Canada,GK,Torino,63,87,91,69,59,65,24,2,5
+Karim Reed,28,Egypt,CB,Paris Saint-Germain,84,84,86,56,34,79,6,16,21
+Kevin Adams,35,England,RB,Monaco,63,67,54,65,53,63,5,14,24
+Liam Khan,24,Spain,LB,Marseille,94,86,83,50,72,80,9,3,13
+Lucas Rossi,31,Germany,RM,Lille,71,52,56,85,39,62,9,6,26
+Luis Ahmed,20,France,LM,Lyon,68,88,90,66,62,76,8,1,10
+Marco Kim,27,Netherlands,CM,Nice,95,72,67,52,30,66,24,4,21
+Marcus Santos,34,Portugal,CDM,Lens,65,92,78,85,75,72,17,0,12
+Martin Anders,23,Brazil,CAM,Rennes,59,89,59,84,32,68,18,17,14
+Mateo Kovac,30,Argentina,ST,Nantes,82,53,52,69,53,95,27,1,27
+Matteo Schmidt,19,Italy,CF,Strasbourg,68,88,65,92,36,67,24,17,31
+Adam Anders,26,Morocco,RW,Ajax,94,92,59,65,85,55,25,5,31
+Ahmed Kovac,33,Belgium,LW,PSV,56,56,71,76,81,87,27,7,22
+Alex Schmidt,22,Denmark,GK,Feyenoord,65,95,94,56,54,47,27,15,19
+Amir Baker,29,Sweden,CB,AZ Alkmaar,67,74,72,69,82,95,27,7,19
+Andre Lee,18,Norway,RB,Twente,56,87,62,75,51,62,27,2,22
+Antonio Silva,25,Nigeria,LB,Utrecht,77,86,82,75,73,79,10,0,12
+Arthur Bennett,32,Ghana,RM,Sporting CP,71,56,87,66,32,51,19,13,27
+Benjamin Lewis,21,Japan,LM,Benfica,75,72,88,82,37,69,28,18,17
+Bilal Smith,28,United States,CM,Porto,71,47,77,50,63,79,21,6,28
+Bruno Brown,35,Canada,CDM,Braga,82,49,92,71,69,65,21,3,24
+Callum Lopez,24,Egypt,CAM,Celtic,87,64,92,76,50,70,22,9,13
+Carlos Taylor,31,England,ST,Rangers,67,71,92,74,73,92,28,5,24
+Chris Costa,20,Spain,CF,Galatasaray,80,80,50,69,48,58,13,18,25
+Daniel Martin,27,Germany,RW,Fenerbahce,84,73,78,93,43,77,15,5,10
+David Thomas,34,France,LW,Besiktas,73,77,92,90,69,66,2,7,24
+Diego Davies,23,Netherlands,GK,Trabzonspor,69,57,59,51,32,60,15,2,34
+Dominic Meyer,30,Portugal,CB,Club Brugge,81,85,86,62,75,89,12,15,30
+Edwin Walker,19,Brazil,RB,Anderlecht,70,54,91,94,30,93,27,3,32
+Elias Diaz,26,Argentina,LB,Genk,69,56,94,83,59,48,17,7,12
+Emil Miller,33,Italy,RM,Royal Antwerp,84,53,79,92,63,80,19,10,33
+Eric White,22,Morocco,LM,Shakhtar Donetsk,94,91,82,77,83,80,14,5,35
+Ethan Evans,29,Belgium,CM,Dynamo Kyiv,83,61,65,90,47,94,24,16,36
+Felix Mohamed,18,Denmark,CDM,Red Bull Salzburg,95,60,67,78,34,90,9,7,22
+Finn Wilson,25,Sweden,CAM,Sturm Graz,76,65,84,55,38,54,7,12,14
+Gabriel Fischer,32,Norway,ST,Young Boys,68,49,76,76,51,79,14,13,8
+George Murphy,21,Nigeria,CF,Basel,68,71,74,87,90,89,0,18,29
+Hugo Wright,28,Ghana,RW,FC Copenhagen,85,45,72,69,78,69,27,13,19
+Ibrahim Garcia,35,Japan,LW,Midtjylland,86,59,67,77,61,46,12,10,30
+Ivan Nielsen,24,United States,GK,Malmo FF,65,74,58,89,64,46,12,18,6
+Jack Young,31,Canada,CB,AIK,60,86,77,58,85,74,5,1,21
+Jacob Hassan,20,Egypt,RB,Zenit,79,65,63,79,50,66,24,12,22
+Jamal Novak,27,England,LB,CSKA Moscow,81,61,55,80,31,92,17,1,27
+James Zhang,34,Spain,RM,Flamengo,69,86,54,91,32,93,0,7,17
+Jamie Hernandez,23,Germany,LM,Palmeiras,56,84,59,65,38,75,21,3,18
+Javier Okafor,30,France,CM,Sao Paulo,84,89,66,73,40,83,19,3,15
+Joel Zimmer,19,Netherlands,CDM,Corinthians,74,51,87,51,89,64,18,12,30
+Jonas Ivanov,26,Portugal,CAM,Santos,67,49,87,94,83,85,7,3,24
+Jordan Parker,33,Brazil,ST,Gremio,93,52,86,52,52,79,13,11,9
+Jose Moreau,22,Argentina,CF,River Plate,87,86,71,50,84,71,26,15,11
+Julian Jackson,29,Italy,RW,Boca Juniors,82,68,90,79,75,54,13,5,38
+Karim Petrov,18,Morocco,LW,Racing Club,96,62,89,84,79,75,14,13,22
+Kevin Dubois,25,Belgium,GK,Atletico Nacional,75,60,55,67,86,73,7,14,29
+Liam Johnson,32,Denmark,CB,Club America,76,46,81,70,41,76,6,11,21
+Lucas Reed,21,Sweden,RB,Chivas Guadalajara,76,62,88,94,86,62,17,0,38
+Luis Adams,28,Norway,LB,LA Galaxy,67,50,65,96,56,76,17,7,35
+Marco Khan,35,Nigeria,RM,Inter Miami,96,90,81,78,80,46,2,9,19
+Marcus Rossi,24,Ghana,LM,New York City FC,80,89,65,69,72,82,11,15,38
+Martin Ahmed,31,Japan,CM,Toronto FC,77,72,85,71,52,89,14,8,24
+Mateo Kim,20,United States,CDM,Al Hilal,71,59,57,96,42,65,3,17,16
+Matteo Santos,27,Canada,CAM,Al Nassr,67,58,80,67,76,82,24,16,23

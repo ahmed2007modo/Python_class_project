@@ -1,0 +1,101 @@
+﻿name,country,league,budget,wage_budget,wins,draws,losses,league_titles,European_titles
+Manchester City,England,ENG-Premier League,25000000,500000,8,3,2,0,0
+Arsenal,England,ENG-Premier League,38750000,775000,11,5,7,7,3
+Liverpool,England,ENG-Premier League,52500000,1050000,14,7,12,14,6
+Manchester United,England,ENG-Premier League,66250000,1325000,17,9,17,21,9
+Chelsea,England,ENG-Premier League,80000000,1600000,20,11,4,28,12
+Tottenham Hotspur,England,ENG-Premier League,93750000,1875000,23,13,9,0,0
+Newcastle United,England,ENG-Premier League,107500000,2150000,26,3,14,7,3
+Aston Villa,England,ENG-Premier League,121250000,2425000,29,5,19,14,6
+West Ham United,England,ENG-Premier League,135000000,2700000,32,7,6,21,9
+Brighton & Hove Albion,England,ENG-Premier League,148750000,2975000,10,9,11,28,12
+Real Madrid,Spain,ESP-La Liga,162500000,3250000,13,11,16,0,0
+Barcelona,Spain,ESP-La Liga,176250000,3525000,16,13,3,7,3
+Atletico Madrid,Spain,ESP-La Liga,190000000,3800000,19,3,8,14,6
+Girona,Spain,ESP-La Liga,203750000,4075000,22,5,13,21,9
+Athletic Club,Spain,ESP-La Liga,217500000,4350000,25,7,18,28,12
+Real Sociedad,Spain,ESP-La Liga,231250000,4625000,28,9,5,0,0
+Sevilla,Spain,ESP-La Liga,245000000,4900000,31,11,10,7,3
+Valencia,Spain,ESP-La Liga,258750000,5175000,9,13,15,14,6
+Villarreal,Spain,ESP-La Liga,272500000,5450000,12,3,2,21,9
+Real Betis,Spain,ESP-La Liga,286250000,5725000,15,5,7,28,12
+Bayern Munich,Germany,GER-Bundesliga,300000000,6000000,18,7,12,0,0
+Borussia Dortmund,Germany,GER-Bundesliga,313750000,6275000,21,9,17,7,3
+Bayer 04 Leverkusen,Germany,GER-Bundesliga,327500000,6550000,24,11,4,14,6
+RB Leipzig,Germany,GER-Bundesliga,341250000,6825000,27,13,9,21,9
+Eintracht Frankfurt,Germany,GER-Bundesliga,355000000,7100000,30,3,14,28,12
+VfB Stuttgart,Germany,GER-Bundesliga,368750000,7375000,8,5,19,0,0
+Wolfsburg,Germany,GER-Bundesliga,382500000,7650000,11,7,6,7,3
+Borussia Monchengladbach,Germany,GER-Bundesliga,396250000,7925000,14,9,11,14,6
+Freiburg,Germany,GER-Bundesliga,410000000,8200000,17,11,16,21,9
+Hoffenheim,Germany,GER-Bundesliga,423750000,8475000,20,13,3,28,12
+Inter,Italy,ITA-Serie A,437500000,8750000,23,3,8,0,0
+AC Milan,Italy,ITA-Serie A,451250000,9025000,26,5,13,7,3
+Juventus,Italy,ITA-Serie A,465000000,9300000,29,7,18,14,6
+Napoli,Italy,ITA-Serie A,478750000,9575000,32,9,5,21,9
+Roma,Italy,ITA-Serie A,492500000,9850000,10,11,10,28,12
+Lazio,Italy,ITA-Serie A,31250000,10125000,13,13,15,0,0
+Atalanta,Italy,ITA-Serie A,45000000,10400000,16,3,2,7,3
+Fiorentina,Italy,ITA-Serie A,58750000,10675000,19,5,7,14,6
+Bologna,Italy,ITA-Serie A,72500000,10950000,22,7,12,21,9
+Torino,Italy,ITA-Serie A,86250000,11225000,25,9,17,28,12
+Paris Saint-Germain,France,FRA-Ligue 1,100000000,11500000,28,11,4,0,0
+Monaco,Monaco,FRA-Ligue 1,113750000,11775000,31,13,9,7,3
+Marseille,France,FRA-Ligue 1,127500000,12050000,9,3,14,14,6
+Lille,France,FRA-Ligue 1,141250000,12325000,12,5,19,21,9
+Lyon,France,FRA-Ligue 1,155000000,12600000,15,7,6,28,12
+Nice,France,FRA-Ligue 1,168750000,12875000,18,9,11,0,0
+Lens,France,FRA-Ligue 1,182500000,650000,21,11,16,7,3
+Rennes,France,FRA-Ligue 1,196250000,925000,24,13,3,14,6
+Nantes,France,FRA-Ligue 1,210000000,1200000,27,3,8,21,9
+Strasbourg,France,FRA-Ligue 1,223750000,1475000,30,5,13,28,12
+Ajax,Netherlands,NED-Eredivisie,237500000,1750000,8,7,18,0,0
+PSV,Netherlands,NED-Eredivisie,251250000,2025000,11,9,5,7,3
+Feyenoord,Netherlands,NED-Eredivisie,265000000,2300000,14,11,10,14,6
+AZ Alkmaar,Netherlands,NED-Eredivisie,278750000,2575000,17,13,15,21,9
+Twente,Netherlands,NED-Eredivisie,292500000,2850000,20,3,2,28,12
+Utrecht,Netherlands,NED-Eredivisie,306250000,3125000,23,5,7,0,0
+Sporting CP,Portugal,POR-Liga Portugal,320000000,3400000,26,7,12,7,3
+Benfica,Portugal,POR-Liga Portugal,333750000,3675000,29,9,17,14,6
+Porto,Portugal,POR-Liga Portugal,347500000,3950000,32,11,4,21,9
+Braga,Portugal,POR-Liga Portugal,361250000,4225000,10,13,9,28,12
+Celtic,Scotland,SCO-Premiership,375000000,4500000,13,3,14,0,0
+Rangers,Scotland,SCO-Premiership,388750000,4775000,16,5,19,7,3
+Galatasaray,Turkey,TUR-Super Lig,402500000,5050000,19,7,6,14,6
+Fenerbahce,Turkey,TUR-Super Lig,416250000,5325000,22,9,11,21,9
+Besiktas,Turkey,TUR-Super Lig,430000000,5600000,25,11,16,28,12
+Trabzonspor,Turkey,TUR-Super Lig,443750000,5875000,28,13,3,0,0
+Club Brugge,Belgium,BEL-Pro League,457500000,6150000,31,3,8,7,3
+Anderlecht,Belgium,BEL-Pro League,471250000,6425000,9,5,13,14,6
+Genk,Belgium,BEL-Pro League,485000000,6700000,12,7,18,21,9
+Royal Antwerp,Belgium,BEL-Pro League,498750000,6975000,15,9,5,28,12
+Shakhtar Donetsk,Ukraine,UKR-Premier League,37500000,7250000,18,11,10,0,0
+Dynamo Kyiv,Ukraine,UKR-Premier League,51250000,7525000,21,13,15,7,3
+Red Bull Salzburg,Austria,AUT-Bundesliga,65000000,7800000,24,3,2,14,6
+Sturm Graz,Austria,AUT-Bundesliga,78750000,8075000,27,5,7,21,9
+Young Boys,Switzerland,SUI-Super League,92500000,8350000,30,7,12,28,12
+Basel,Switzerland,SUI-Super League,106250000,8625000,8,9,17,0,0
+FC Copenhagen,Denmark,DEN-Superliga,120000000,8900000,11,11,4,7,3
+Midtjylland,Denmark,DEN-Superliga,133750000,9175000,14,13,9,14,6
+Malmo FF,Sweden,SWE-Allsvenskan,147500000,9450000,17,3,14,21,9
+AIK,Sweden,SWE-Allsvenskan,161250000,9725000,20,5,19,28,12
+Zenit,Russia,RUS-Premier League,175000000,10000000,23,7,6,0,0
+CSKA Moscow,Russia,RUS-Premier League,188750000,10275000,26,9,11,7,3
+Flamengo,Brazil,BRA-Serie A,202500000,10550000,29,11,16,14,6
+Palmeiras,Brazil,BRA-Serie A,216250000,10825000,32,13,3,21,9
+Sao Paulo,Brazil,BRA-Serie A,230000000,11100000,10,3,8,28,12
+Corinthians,Brazil,BRA-Serie A,243750000,11375000,13,5,13,0,0
+Santos,Brazil,BRA-Serie A,257500000,11650000,16,7,18,7,3
+Gremio,Brazil,BRA-Serie A,271250000,11925000,19,9,5,14,6
+River Plate,Argentina,ARG-Primera Division,285000000,12200000,22,11,10,21,9
+Boca Juniors,Argentina,ARG-Primera Division,298750000,12475000,25,13,15,28,12
+Racing Club,Argentina,ARG-Primera Division,312500000,12750000,28,3,2,0,0
+Atletico Nacional,Colombia,COL-Primera A,326250000,525000,31,5,7,7,3
+Club America,Mexico,MEX-Liga MX,340000000,800000,9,7,12,14,6
+Chivas Guadalajara,Mexico,MEX-Liga MX,353750000,1075000,12,9,17,21,9
+LA Galaxy,United States,USA-MLS,367500000,1350000,15,11,4,28,12
+Inter Miami,United States,USA-MLS,381250000,1625000,18,13,9,0,0
+New York City FC,United States,USA-MLS,395000000,1900000,21,3,14,7,3
+Toronto FC,Canada,CAN-MLS,408750000,2175000,24,5,19,14,6
+Al Hilal,Saudi Arabia,SAU-Pro League,422500000,2450000,27,7,6,21,9
+Al Nassr,Saudi Arabia,SAU-Pro League,436250000,2725000,30,9,11,28,12
