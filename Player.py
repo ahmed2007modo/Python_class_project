@@ -109,20 +109,20 @@ def check_statistics(Stat):
 
 class Players:
     def __init__(self, name, age, nationality, position, club, pace, shooting, passing, dribbling, defending, physical, goals, assists, appearances):
-        self.set_name = name
-        self.set_age = age
-        self.set_nationality = nationality
-        self.set_position = position
-        self.set_club = club
-        self.set_pace = pace
-        self.set_shooting = shooting
-        self.set_passing = passing
-        self.set_dribbling = dribbling
-        self.set_defending = defending
-        self.set_physical = physical
-        self.set_goals = goals
-        self.set_assists = assists
-        self.set_appearances = appearances
+        self.set_name(name)
+        self.set_age(age)
+        self.set_nationality(nationality)
+        self.set_position(position)
+        self.set_club(club)
+        self.set_pace(pace)
+        self.set_shooting(shooting)
+        self.set_passing(passing)
+        self.set_dribbling(dribbling)
+        self.set_defending(defending)
+        self.set_physical(physical)
+        self.set_goals(goals)
+        self.set_assists(assists)
+        self.set_appearances(appearances)
 
     def get_overall(self, pace, shooting, dribbling, defending, physical):
         overall = sum([pace, shooting, dribbling, defending, physical]) / 5
@@ -255,21 +255,45 @@ class Players:
         else:
             raise invalid_appearances("""Invalid appearances: Number of appearances can not be negative or letters""")
 
-    def __str__(self):
-        return f"""name: {self.name}
-age: {self.age}
-nationality: {self.nationality}
-position: {self.position}
-club: {self.club}
-pace: {self.pace}
-shooting: {self.shooting}
-passing:{self.passing}
-dribbling: {self.dribbling}
-defending: {self.defending}
-physical: {self.physical}
-goals: {self.goals}
-assists: {self.assists}
-appearances: {self.appearances}
-Overall: {self.get_overall}
-Market Value: {self.get_market_value}"""
+    def get_name(self):
+        return self.name
+
+    def get_age(self):
+        return self.age
+
+    def get_nationality(self):
+        return self.nationality
+
+    def get_position(self):
+        return self.position
+
+    def get_club(self):
+        return self.club
+
+    def get_pace(self):
+        return self.pace
+
+    def get_shooting(self):
+        return self.shooting
+
+    def get_passing(self):
+        return self.passing
+
+    def get_dribbling(self):
+        return self.dribbling
+
+    def get_defending(self):
+        return self.defending
+
+    def get_physical(self):
+        return self.physical
+
+    def get_goals(self):
+        return self.goals
+
+    def get_assists(self):
+        return self.assists
+
+    def get_appearances(self):
+        return self.appearances
             

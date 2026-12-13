@@ -1,0 +1,101 @@
+﻿transfer_id,player,selling_club,buying_club,transfer_fee,contract_dates,status
+TRF000001,Kylian Mbappe,Chelsea,Borussia Dortmund,6750000,06.07.2026;06.07.2029,accepted
+TRF000002,Erling Haaland,Tottenham Hotspur,Inter,8500000,11.07.2026;11.07.2029,pending
+TRF000003,Jude Bellingham,Aston Villa,Ajax,10250000,16.07.2026;16.07.2029,rejected
+TRF000004,Vinicius Junior,Barcelona,Celtic,12000000,21.07.2026;21.07.2029,accepted
+TRF000005,Mohamed Salah,Sevilla,Chelsea,13750000,26.07.2026;26.07.2029,pending
+TRF000006,Bukayo Saka,Borussia Dortmund,Real Madrid,15500000,31.07.2026;28.07.2029,rejected
+TRF000007,Phil Foden,Bayer 04 Leverkusen,Borussia Dortmund,17250000,05.08.2026;05.08.2029,accepted
+TRF000008,Kevin De Bruyne,Marseille,Inter,19000000,10.08.2026;10.08.2029,pending
+TRF000009,Harry Kane,AC Milan,Ajax,20750000,15.08.2026;15.08.2029,rejected
+TRF000010,Robert Lewandowski,Napoli,Celtic,22500000,20.08.2026;20.08.2029,accepted
+TRF000011,Lamine Yamal,Ajax,Chelsea,24250000,25.08.2026;25.08.2029,pending
+TRF000012,Pedri,Benfica,Real Madrid,26000000,30.08.2026;28.08.2029,rejected
+TRF000013,Rodri,Sporting CP,Borussia Dortmund,27750000,04.09.2026;04.09.2029,accepted
+TRF000014,Declan Rice,Galatasaray,Inter,29500000,09.09.2026;09.09.2029,pending
+TRF000015,Martin Odegaard,Arsenal,Ajax,31250000,14.09.2026;14.09.2029,rejected
+TRF000016,Bruno Fernandes,Chelsea,Celtic,33000000,19.09.2026;19.09.2029,accepted
+TRF000017,Marcus Rashford,Tottenham Hotspur,Chelsea,34750000,24.09.2026;24.09.2029,pending
+TRF000018,Cole Palmer,Aston Villa,Real Madrid,36500000,29.09.2026;28.09.2029,rejected
+TRF000019,Enzo Fernandez,Barcelona,Borussia Dortmund,38250000,04.10.2026;04.10.2029,accepted
+TRF000020,William Saliba,Sevilla,Inter,40000000,09.10.2026;09.10.2029,pending
+TRF000021,Virgil van Dijk,Borussia Dortmund,Ajax,41750000,14.10.2026;14.10.2029,rejected
+TRF000022,Trent Alexander-Arnold,Bayer 04 Leverkusen,Celtic,43500000,19.10.2026;19.10.2029,accepted
+TRF000023,Son Heung-min,Marseille,Chelsea,45250000,24.10.2026;24.10.2029,pending
+TRF000024,Lautaro Martinez,AC Milan,Real Madrid,47000000,29.10.2026;28.10.2029,rejected
+TRF000025,Federico Valverde,Napoli,Borussia Dortmund,48750000,03.11.2026;03.11.2029,accepted
+TRF000026,Antoine Griezmann,Ajax,Inter,50500000,08.11.2026;08.11.2029,pending
+TRF000027,Jamal Musiala,Benfica,Ajax,52250000,13.11.2026;13.11.2029,rejected
+TRF000028,Florian Wirtz,Sporting CP,Celtic,54000000,18.11.2026;18.11.2029,accepted
+TRF000029,Victor Osimhen,Galatasaray,Chelsea,55750000,23.11.2026;23.11.2029,pending
+TRF000030,Rafael Leao,Arsenal,Real Madrid,57500000,28.11.2026;28.11.2029,rejected
+TRF000031,Ousmane Dembele,Chelsea,Borussia Dortmund,59250000,03.12.2026;03.12.2029,accepted
+TRF000032,Achraf Hakimi,Tottenham Hotspur,Inter,61000000,08.12.2026;08.12.2029,pending
+TRF000033,Bernardo Silva,Aston Villa,Ajax,62750000,13.12.2026;13.12.2029,rejected
+TRF000034,Joao Cancelo,Barcelona,Celtic,64500000,18.12.2026;18.12.2029,accepted
+TRF000035,Ruben Dias,Sevilla,Chelsea,66250000,23.12.2026;23.12.2029,pending
+TRF000036,Gabriel Jesus,Borussia Dortmund,Real Madrid,68000000,01.07.2026;01.07.2029,rejected
+TRF000037,Kai Havertz,Bayer 04 Leverkusen,Borussia Dortmund,69750000,06.07.2026;06.07.2029,accepted
+TRF000038,Darwin Nunez,Marseille,Inter,71500000,11.07.2026;11.07.2029,pending
+TRF000039,Luis Diaz,AC Milan,Ajax,73250000,16.07.2026;16.07.2029,rejected
+TRF000040,Rodrygo,Napoli,Celtic,75000000,21.07.2026;21.07.2029,accepted
+TRF000041,Eduardo Camavinga,Ajax,Chelsea,76750000,26.07.2026;26.07.2029,pending
+TRF000042,Aurelien Tchouameni,Benfica,Real Madrid,78500000,31.07.2026;28.07.2029,rejected
+TRF000043,Gavi,Sporting CP,Borussia Dortmund,80250000,05.08.2026;05.08.2029,accepted
+TRF000044,Frenkie de Jong,Galatasaray,Inter,82000000,10.08.2026;10.08.2029,pending
+TRF000045,Raphinha,Arsenal,Ajax,83750000,15.08.2026;15.08.2029,rejected
+TRF000046,Julian Alvarez,Chelsea,Celtic,85500000,20.08.2026;20.08.2029,accepted
+TRF000047,Mason Mount,Tottenham Hotspur,Chelsea,87250000,25.08.2026;25.08.2029,pending
+TRF000048,Alejandro Garnacho,Aston Villa,Real Madrid,89000000,30.08.2026;28.08.2029,rejected
+TRF000049,Alexander Isak,Barcelona,Borussia Dortmund,90750000,04.09.2026;04.09.2029,accepted
+TRF000050,Ollie Watkins,Sevilla,Inter,92500000,09.09.2026;09.09.2029,pending
+TRF000051,Kylian Mbappe,Borussia Dortmund,Ajax,94250000,14.09.2026;14.09.2029,rejected
+TRF000052,Erling Haaland,Bayer 04 Leverkusen,Celtic,96000000,19.09.2026;19.09.2029,accepted
+TRF000053,Jude Bellingham,Marseille,Chelsea,97750000,24.09.2026;24.09.2029,pending
+TRF000054,Vinicius Junior,AC Milan,Real Madrid,99500000,29.09.2026;28.09.2029,rejected
+TRF000055,Mohamed Salah,Napoli,Borussia Dortmund,101250000,04.10.2026;04.10.2029,accepted
+TRF000056,Bukayo Saka,Ajax,Inter,103000000,09.10.2026;09.10.2029,pending
+TRF000057,Phil Foden,Benfica,Ajax,104750000,14.10.2026;14.10.2029,rejected
+TRF000058,Kevin De Bruyne,Sporting CP,Celtic,106500000,19.10.2026;19.10.2029,accepted
+TRF000059,Harry Kane,Galatasaray,Chelsea,108250000,24.10.2026;24.10.2029,pending
+TRF000060,Robert Lewandowski,Arsenal,Real Madrid,110000000,29.10.2026;28.10.2029,rejected
+TRF000061,Lamine Yamal,Chelsea,Borussia Dortmund,111750000,03.11.2026;03.11.2029,accepted
+TRF000062,Pedri,Tottenham Hotspur,Inter,113500000,08.11.2026;08.11.2029,pending
+TRF000063,Rodri,Aston Villa,Ajax,115250000,13.11.2026;13.11.2029,rejected
+TRF000064,Declan Rice,Barcelona,Celtic,117000000,18.11.2026;18.11.2029,accepted
+TRF000065,Martin Odegaard,Sevilla,Chelsea,118750000,23.11.2026;23.11.2029,pending
+TRF000066,Bruno Fernandes,Borussia Dortmund,Real Madrid,120500000,28.11.2026;28.11.2029,rejected
+TRF000067,Marcus Rashford,Bayer 04 Leverkusen,Borussia Dortmund,122250000,03.12.2026;03.12.2029,accepted
+TRF000068,Cole Palmer,Marseille,Inter,124000000,08.12.2026;08.12.2029,pending
+TRF000069,Enzo Fernandez,AC Milan,Ajax,125750000,13.12.2026;13.12.2029,rejected
+TRF000070,William Saliba,Napoli,Celtic,127500000,18.12.2026;18.12.2029,accepted
+TRF000071,Virgil van Dijk,Ajax,Chelsea,129250000,23.12.2026;23.12.2029,pending
+TRF000072,Trent Alexander-Arnold,Benfica,Real Madrid,131000000,01.07.2026;01.07.2029,rejected
+TRF000073,Son Heung-min,Sporting CP,Borussia Dortmund,132750000,06.07.2026;06.07.2029,accepted
+TRF000074,Lautaro Martinez,Galatasaray,Inter,134500000,11.07.2026;11.07.2029,pending
+TRF000075,Federico Valverde,Arsenal,Ajax,136250000,16.07.2026;16.07.2029,rejected
+TRF000076,Antoine Griezmann,Chelsea,Celtic,138000000,21.07.2026;21.07.2029,accepted
+TRF000077,Jamal Musiala,Tottenham Hotspur,Chelsea,139750000,26.07.2026;26.07.2029,pending
+TRF000078,Florian Wirtz,Aston Villa,Real Madrid,141500000,31.07.2026;28.07.2029,rejected
+TRF000079,Victor Osimhen,Barcelona,Borussia Dortmund,143250000,05.08.2026;05.08.2029,accepted
+TRF000080,Rafael Leao,Sevilla,Inter,145000000,10.08.2026;10.08.2029,pending
+TRF000081,Ousmane Dembele,Borussia Dortmund,Ajax,146750000,15.08.2026;15.08.2029,rejected
+TRF000082,Achraf Hakimi,Bayer 04 Leverkusen,Celtic,148500000,20.08.2026;20.08.2029,accepted
+TRF000083,Bernardo Silva,Marseille,Chelsea,150250000,25.08.2026;25.08.2029,pending
+TRF000084,Joao Cancelo,AC Milan,Real Madrid,152000000,30.08.2026;28.08.2029,rejected
+TRF000085,Ruben Dias,Napoli,Borussia Dortmund,153750000,04.09.2026;04.09.2029,accepted
+TRF000086,Gabriel Jesus,Ajax,Inter,155500000,09.09.2026;09.09.2029,pending
+TRF000087,Kai Havertz,Benfica,Ajax,157250000,14.09.2026;14.09.2029,rejected
+TRF000088,Darwin Nunez,Sporting CP,Celtic,159000000,19.09.2026;19.09.2029,accepted
+TRF000089,Luis Diaz,Galatasaray,Chelsea,160750000,24.09.2026;24.09.2029,pending
+TRF000090,Rodrygo,Arsenal,Real Madrid,162500000,29.09.2026;28.09.2029,rejected
+TRF000091,Eduardo Camavinga,Chelsea,Borussia Dortmund,164250000,04.10.2026;04.10.2029,accepted
+TRF000092,Aurelien Tchouameni,Tottenham Hotspur,Inter,166000000,09.10.2026;09.10.2029,pending
+TRF000093,Gavi,Aston Villa,Ajax,167750000,14.10.2026;14.10.2029,rejected
+TRF000094,Frenkie de Jong,Barcelona,Celtic,169500000,19.10.2026;19.10.2029,accepted
+TRF000095,Raphinha,Sevilla,Chelsea,171250000,24.10.2026;24.10.2029,pending
+TRF000096,Julian Alvarez,Borussia Dortmund,Real Madrid,173000000,29.10.2026;28.10.2029,rejected
+TRF000097,Mason Mount,Bayer 04 Leverkusen,Borussia Dortmund,174750000,03.11.2026;03.11.2029,accepted
+TRF000098,Alejandro Garnacho,Marseille,Inter,176500000,08.11.2026;08.11.2029,pending
+TRF000099,Alexander Isak,AC Milan,Ajax,178250000,13.11.2026;13.11.2029,rejected
+TRF000100,Ollie Watkins,Napoli,Celtic,180000000,18.11.2026;18.11.2029,accepted

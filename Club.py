@@ -75,17 +75,17 @@ def check_statistics(Stat):
 
 class club:
     def __init__(self, name, country, league, budget, wage_budget, players, wins, draws, losses, league_titles, European_titles):
-        self.set_name = name
-        self.set_country = country
-        self.set_league = league
-        self.set_budget = budget
-        self.set_wage_budget = wage_budget
-        self.set_players = players
-        self.set_wins = wins
-        self.set_draw = draws
-        self.set_losses = losses
-        self.set_league_titles = league_titles
-        self.set_European_titles = European_titles
+        self.set_name(name)
+        self.set_country(country)
+        self.set_league(league)
+        self.set_budget(budget)
+        self.set_wage_budget(wage_budget)
+        self.set_players(players)
+        self.set_wins(wins)
+        self.set_draw(draws)
+        self.set_losses(losses)
+        self.set_league_titles(league_titles)
+        self.set_European_titles(European_titles)
 
 
 
@@ -187,3 +187,36 @@ class club:
             self.players.remove(player)
         else:
             raise invalid_players("Player is not in this club")
+
+    def get_name(self):
+        return self.name
+
+    def get_country(self):
+        return self.country
+
+    def get_league(self):
+        return self.league
+
+    def get_budget(self):
+        return self.budget
+
+    def get_wage_budget(self):
+        return self.wage_budget
+
+    def get_players(self):
+        return self.players
+
+    def get_wins(self):
+        return self.wins
+
+    def get_draws(self):
+        return self.draws
+
+    def get_losses(self):
+        return self.losses
+
+    def get_league_titles(self):
+        return self.league_titles
+
+    def get_European_titles(self):
+        return self.European_titles

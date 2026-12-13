@@ -219,5 +219,23 @@ class Transfer:
         total_days = (remaining_years * 365) + (remaining_months * 30) + remaining_days
 
         return total_days
-    def __str__(self):
-        return f"Transfer ID: {self.transfer_id} | Player: {self.player} | Selling Club: {self.selling_club} | Buying Club: {self.buying_club} | Transfer Fee: €{self.transfer_fee} | Contract Dates: {self.contract_dates} | Contract Length: {self.get_length_of_contract()} | Remaining Days: {self.get_remaining_days()} | Status: {self.status}"
+    def get_transfer_id(self):
+        return self.transfer_id
+
+    def get_player(self):
+        return self.player
+
+    def get_selling_club(self):
+        return self.selling_club
+
+    def get_buying_club(self):
+        return self.buying_club
+
+    def get_transfer_fee(self):
+        return self.transfer_fee
+
+    def get_contract_dates(self):
+        return self.contract_dates
+
+    def get_status(self):
+        return self.status

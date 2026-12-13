@@ -1,0 +1,101 @@
+﻿match_id,home_club,away_club,match_date,home_goals,away_goals,competition
+MCH000001,Chelsea,Bayern Munich,04.08.2026,4,0,Premier League
+MCH000002,Newcastle United,AC Milan,07.08.2026,1,3,La Liga
+MCH000003,Barcelona,Porto,10.08.2026,3,2,Bundesliga
+MCH000004,Bayern Munich,Chelsea,13.08.2026,0,1,Serie A
+MCH000005,Bayer 04 Leverkusen,Atletico Madrid,16.08.2026,2,0,Ligue 1
+MCH000006,Inter,Marseille,19.08.2026,4,3,Champions League
+MCH000007,Napoli,PSV,22.08.2026,1,2,Europa League
+MCH000008,PSV,Arsenal,25.08.2026,3,1,Conference League
+MCH000009,Sporting CP,Real Madrid,28.08.2026,0,0,Premier League
+MCH000010,Manchester City,Bayer 04 Leverkusen,31.08.2026,2,3,La Liga
+MCH000011,Chelsea,Roma,03.09.2026,4,2,Bundesliga
+MCH000012,Newcastle United,Galatasaray,06.09.2026,1,1,Serie A
+MCH000013,Barcelona,Newcastle United,09.09.2026,3,0,Ligue 1
+MCH000014,Bayern Munich,Borussia Dortmund,12.09.2026,0,3,Champions League
+MCH000015,Bayer 04 Leverkusen,Juventus,15.09.2026,2,2,Europa League
+MCH000016,Inter,Sporting CP,18.09.2026,4,1,Conference League
+MCH000017,Napoli,Manchester United,21.09.2026,1,0,Premier League
+MCH000018,PSV,Sevilla,24.09.2026,3,3,La Liga
+MCH000019,Sporting CP,Inter,27.09.2026,0,2,Bundesliga
+MCH000020,Manchester City,Benfica,30.09.2026,2,1,Serie A
+MCH000021,Chelsea,Liverpool,03.10.2026,4,0,Ligue 1
+MCH000022,Newcastle United,Barcelona,06.10.2026,1,3,Champions League
+MCH000023,Barcelona,Paris Saint-Germain,09.10.2026,3,2,Europa League
+MCH000024,Bayern Munich,Ajax,12.10.2026,0,1,Conference League
+MCH000025,Bayer 04 Leverkusen,Manchester City,15.10.2026,2,0,Premier League
+MCH000026,Inter,Aston Villa,18.10.2026,4,3,La Liga
+MCH000027,Napoli,RB Leipzig,21.10.2026,1,2,Bundesliga
+MCH000028,PSV,Napoli,24.10.2026,3,1,Serie A
+MCH000029,Sporting CP,Celtic,27.10.2026,0,0,Ligue 1
+MCH000030,Manchester City,Tottenham Hotspur,30.10.2026,2,3,Champions League
+MCH000031,Chelsea,Bayern Munich,02.11.2026,4,2,Europa League
+MCH000032,Newcastle United,AC Milan,05.11.2026,1,1,Conference League
+MCH000033,Barcelona,Porto,08.11.2026,3,0,Premier League
+MCH000034,Bayern Munich,Chelsea,11.11.2026,0,3,La Liga
+MCH000035,Bayer 04 Leverkusen,Atletico Madrid,14.11.2026,2,2,Bundesliga
+MCH000036,Inter,Marseille,17.11.2026,4,1,Serie A
+MCH000037,Napoli,PSV,20.11.2026,1,0,Ligue 1
+MCH000038,PSV,Arsenal,23.11.2026,3,3,Champions League
+MCH000039,Sporting CP,Real Madrid,26.11.2026,0,2,Europa League
+MCH000040,Manchester City,Bayer 04 Leverkusen,01.08.2026,2,1,Conference League
+MCH000041,Chelsea,Roma,04.08.2026,4,0,Premier League
+MCH000042,Newcastle United,Galatasaray,07.08.2026,1,3,La Liga
+MCH000043,Barcelona,Newcastle United,10.08.2026,3,2,Bundesliga
+MCH000044,Bayern Munich,Borussia Dortmund,13.08.2026,0,1,Serie A
+MCH000045,Bayer 04 Leverkusen,Juventus,16.08.2026,2,0,Ligue 1
+MCH000046,Inter,Sporting CP,19.08.2026,4,3,Champions League
+MCH000047,Napoli,Manchester United,22.08.2026,1,2,Europa League
+MCH000048,PSV,Sevilla,25.08.2026,3,1,Conference League
+MCH000049,Sporting CP,Inter,28.08.2026,0,0,Premier League
+MCH000050,Manchester City,Benfica,31.08.2026,2,3,La Liga
+MCH000051,Chelsea,Liverpool,03.09.2026,4,2,Bundesliga
+MCH000052,Newcastle United,Barcelona,06.09.2026,1,1,Serie A
+MCH000053,Barcelona,Paris Saint-Germain,09.09.2026,3,0,Ligue 1
+MCH000054,Bayern Munich,Ajax,12.09.2026,0,3,Champions League
+MCH000055,Bayer 04 Leverkusen,Manchester City,15.09.2026,2,2,Europa League
+MCH000056,Inter,Aston Villa,18.09.2026,4,1,Conference League
+MCH000057,Napoli,RB Leipzig,21.09.2026,1,0,Premier League
+MCH000058,PSV,Napoli,24.09.2026,3,3,La Liga
+MCH000059,Sporting CP,Celtic,27.09.2026,0,2,Bundesliga
+MCH000060,Manchester City,Tottenham Hotspur,30.09.2026,2,1,Serie A
+MCH000061,Chelsea,Bayern Munich,03.10.2026,4,0,Ligue 1
+MCH000062,Newcastle United,AC Milan,06.10.2026,1,3,Champions League
+MCH000063,Barcelona,Porto,09.10.2026,3,2,Europa League
+MCH000064,Bayern Munich,Chelsea,12.10.2026,0,1,Conference League
+MCH000065,Bayer 04 Leverkusen,Atletico Madrid,15.10.2026,2,0,Premier League
+MCH000066,Inter,Marseille,18.10.2026,4,3,La Liga
+MCH000067,Napoli,PSV,21.10.2026,1,2,Bundesliga
+MCH000068,PSV,Arsenal,24.10.2026,3,1,Serie A
+MCH000069,Sporting CP,Real Madrid,27.10.2026,0,0,Ligue 1
+MCH000070,Manchester City,Bayer 04 Leverkusen,30.10.2026,2,3,Champions League
+MCH000071,Chelsea,Roma,02.11.2026,4,2,Europa League
+MCH000072,Newcastle United,Galatasaray,05.11.2026,1,1,Conference League
+MCH000073,Barcelona,Newcastle United,08.11.2026,3,0,Premier League
+MCH000074,Bayern Munich,Borussia Dortmund,11.11.2026,0,3,La Liga
+MCH000075,Bayer 04 Leverkusen,Juventus,14.11.2026,2,2,Bundesliga
+MCH000076,Inter,Sporting CP,17.11.2026,4,1,Serie A
+MCH000077,Napoli,Manchester United,20.11.2026,1,0,Ligue 1
+MCH000078,PSV,Sevilla,23.11.2026,3,3,Champions League
+MCH000079,Sporting CP,Inter,26.11.2026,0,2,Europa League
+MCH000080,Manchester City,Benfica,01.08.2026,2,1,Conference League
+MCH000081,Chelsea,Liverpool,04.08.2026,4,0,Premier League
+MCH000082,Newcastle United,Barcelona,07.08.2026,1,3,La Liga
+MCH000083,Barcelona,Paris Saint-Germain,10.08.2026,3,2,Bundesliga
+MCH000084,Bayern Munich,Ajax,13.08.2026,0,1,Serie A
+MCH000085,Bayer 04 Leverkusen,Manchester City,16.08.2026,2,0,Ligue 1
+MCH000086,Inter,Aston Villa,19.08.2026,4,3,Champions League
+MCH000087,Napoli,RB Leipzig,22.08.2026,1,2,Europa League
+MCH000088,PSV,Napoli,25.08.2026,3,1,Conference League
+MCH000089,Sporting CP,Celtic,28.08.2026,0,0,Premier League
+MCH000090,Manchester City,Tottenham Hotspur,31.08.2026,2,3,La Liga
+MCH000091,Chelsea,Bayern Munich,03.09.2026,4,2,Bundesliga
+MCH000092,Newcastle United,AC Milan,06.09.2026,1,1,Serie A
+MCH000093,Barcelona,Porto,09.09.2026,3,0,Ligue 1
+MCH000094,Bayern Munich,Chelsea,12.09.2026,0,3,Champions League
+MCH000095,Bayer 04 Leverkusen,Atletico Madrid,15.09.2026,2,2,Europa League
+MCH000096,Inter,Marseille,18.09.2026,4,1,Conference League
+MCH000097,Napoli,PSV,21.09.2026,1,0,Premier League
+MCH000098,PSV,Arsenal,24.09.2026,3,3,La Liga
+MCH000099,Sporting CP,Real Madrid,27.09.2026,0,2,Bundesliga
+MCH000100,Manchester City,Bayer 04 Leverkusen,30.09.2026,2,1,Serie A
