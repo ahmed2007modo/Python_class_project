@@ -1,80 +1,16 @@
-import soccerdata
-import pycountry
+"""Football club model and validation helpers."""
 
-class invalid_club_name(Exception):
-    pass
+class InvalidClubData(ValueError):
+    """Raised when club information is invalid."""
 
-class invalid_country(Exception):
-    pass
 
-class invalid_league(Exception):
-    pass
+class Club:
+    """Represent a football club, its players, budget and achievements."""
 
-class invalid_budget(Exception):
-    pass
-
-class invalid_wage_budget(Exception):
-    pass
-
-class invalid_players(Exception):
-    pass
-
-class invalid_statistics(Exception):
-    pass
-
-def check_club_name(Club):
-    All_Clubs = []
-    for club in soccerdata.sofifa():
-        All_Clubs.append(club)
-    if Club in All_Clubs:
-        return True 
-    else: 
-        return False
-
-def check_country(country):
-    All_countries = []
-    for country in pycountry.countries:
-        All_countries.append(country.name.lower())    
-    if country.lower() not in All_countries:
-        return False
-    else:
-        return True
-
-def check_league_name(League):
-    All_Leagues = []
-    for league in soccerdata.SoFIFA.available_leagues():
-        All_Leagues.append(league.lower())
-
-    if League.lower() in All_Leagues:
-        return True
-    else:
-        return False
-
-def check_money(Money):
-    if not isinstance(Money, int) or isinstance(Money, bool):
-        return False
-    else:
-        return True
-
-def check_player_name(Player):
-    All_Players = []
-    for player in soccerdata.SoFIFA().read_players().index:
-        All_Players.append(player)
-
-    if Player in All_Players:
-        return True
-    else:
-        return False
-    
-def check_statistics(Stat):
-    if isinstance(Stat, int) and not isinstance(Stat, bool) and Stat >= 0:
-        return True
-    else:
-        return False
-    
-
-class club:
-    def __init__(self, name, country, league, budget, wage_budget, players, wins, draws, losses, league_titles, European_titles):
+    def __init__(
+        self, name, country, league, budget, wage_budget, players,
+        wins, draws, losses, league_titles, European_titles
+    ):
         self.set_name(name)
         self.set_country(country)
         self.set_league(league)
@@ -82,111 +18,104 @@ class club:
         self.set_wage_budget(wage_budget)
         self.set_players(players)
         self.set_wins(wins)
-        self.set_draw(draws)
+        self.set_draws(draws)
         self.set_losses(losses)
         self.set_league_titles(league_titles)
         self.set_European_titles(European_titles)
 
+    @staticmethod
+    def _valid_text(value):
+        return isinstance(value, str) and bool(value.strip())
 
+    @staticmethod
+    def _valid_money(value):
+        return isinstance(value, int) and not isinstance(value, bool) and value >= 0
 
+    @staticmethod
+    def _valid_stat(value):
+        return isinstance(value, int) and not isinstance(value, bool) and value >= 0
 
     def set_name(self, name):
-        if check_club_name is True:
-            self.name = name
-        else:
-            raise invalid_club_name("there is no club with this name can you make sure from the name you gave")
+        if not self._valid_text(name):
+            raise InvalidClubData("Club name cannot be empty.")
+        self.name = name.strip()
 
     def set_country(self, country):
-        if check_country is True:
-            self.country = country
-        else:
-            raise invalid_country("The country you wrote does not exist can you make sure that the country already exist or you can try to check the spelling")
+        if not self._valid_text(country):
+            raise InvalidClubData("Country cannot be empty.")
+        self.country = country.strip()
 
     def set_league(self, league):
-        if check_league_name is True:
-            self.league = league
-        else:
-            raise invalid_league("""There is no league with this name:
-            you can re-check the league whether it exists or not or give us """)
-        
+        if not self._valid_text(league):
+            raise InvalidClubData("League cannot be empty.")
+        self.league = league.strip()
+
     def set_budget(self, budget):
-        if check_money(budget) is True:
-            self.budget = budget
-        else:
-            raise invalid_budget("""Error: can not identify the budget:
-            your budget format might not be correct make sure it is only numbers""")
+        if not self._valid_money(budget):
+            raise InvalidClubData("Budget must be a non-negative integer.")
+        self.budget = budget
 
     def set_wage_budget(self, wage_budget):
-        if check_money(wage_budget) is True:
-            self.wage_budget = wage_budget
-        else:
-            raise invalid_budget("""Error: can not identify the budget:
-            your budget format might not be correct make sure it is only numbers""")
-            
-
+        if not self._valid_money(wage_budget):
+            raise InvalidClubData("Wage budget must be a non-negative integer.")
+        self.wage_budget = wage_budget
 
     def set_players(self, players):
-        if check_player_name(players) is True:
-            self.players = players
-        else:
-            raise invalid_players("""Invalid Players: this player does not exist""")
+        if not isinstance(players, list):
+            raise InvalidClubData("Players must be provided as a list.")
+        if not all(hasattr(player, "name") for player in players):
+            raise InvalidClubData("Every item in the players list must be a player object.")
+        self.players = players
+
+    def _set_stat(self, attribute, value):
+        if not self._valid_stat(value):
+            raise InvalidClubData(f"{attribute} must be a non-negative integer.")
+        setattr(self, attribute, value)
 
     def set_wins(self, wins):
-        if check_statistics(wins) is True:
-            self.wins = wins
-        else:
-            raise invalid_statistics("""Error: invalid format you can only store the data here only in numbers""")
+        self._set_stat("wins", wins)
+
+    def set_draws(self, draws):
+        self._set_stat("draws", draws)
 
     def set_losses(self, losses):
-        if check_statistics(losses) is True:
-            self.losses = losses
-        else:
-            raise invalid_statistics("""Error: invalid format you can only store the data here only in numbers""")
-
-    def set_draw(self, draws):
-        if check_statistics(draws) is True:
-            self.draws = draws
-        else:
-            raise invalid_statistics("""Error: invalid format you can only store the data here only in numbers""")
+        self._set_stat("losses", losses)
 
     def set_league_titles(self, league_titles):
-        if check_statistics(league_titles) is True:
-            self.league_titles = league_titles
-        else:
-            raise invalid_statistics("""Error: invalid format you can only store the data here only in numbers""")
+        self._set_stat("league_titles", league_titles)
 
     def set_European_titles(self, European_titles):
-        if check_statistics(European_titles) is True:
-            self.European_titles = European_titles
-        else:
-            raise invalid_statistics("""Error: invalid format you can only store the data here only in numbers""")
+        self._set_stat("European_titles", European_titles)
 
-    def update_statistics(self, new_wins=0, new_draws=0, new_losses=0,new_league_titles=0, new_European_titles=0):
-        statistics = [new_wins, new_draws, new_losses, new_league_titles, new_European_titles]
-
-        for stat in statistics:
-            if check_statistics(stat) is False:
-                raise invalid_statistics("Statistics must be non-negative integers")
-        self.wins = self.wins + new_wins
-        self.draws = self.draws + new_draws
-        self.losses = self.losses + new_losses
-        self.league_titles = self.league_titles + new_league_titles
-        self.European_titles = self.European_titles + new_European_titles
+    def update_statistics(
+        self, new_wins=0, new_draws=0, new_losses=0,
+        new_league_titles=0, new_European_titles=0
+    ):
+        """Add non-negative values to the club's records."""
+        updates = [new_wins, new_draws, new_losses, new_league_titles, new_European_titles]
+        if not all(self._valid_stat(value) for value in updates):
+            raise InvalidClubData("Statistics updates must be non-negative integers.")
+        self.wins += new_wins
+        self.draws += new_draws
+        self.losses += new_losses
+        self.league_titles += new_league_titles
+        self.European_titles += new_European_titles
 
     def add_player(self, player):
-        if check_player_name([player]) is True:
-            if player not in self.players:
-                self.players.append(player)
-            else:
-                raise invalid_players("Player already exists in this club")
-        else:
-            raise invalid_players("Player does not exist")
+        """Add a player object if it is not already in this club."""
+        if not hasattr(player, "name"):
+            raise InvalidClubData("A valid player object is required.")
+        if any(existing.name == player.name for existing in self.players):
+            raise InvalidClubData("Player already exists in this club.")
+        self.players.append(player)
 
-    def remove_player(self, player):
-        if player in self.players:
-            self.players.remove(player)
-        else:
-            raise invalid_players("Player is not in this club")
+    def remove_player(self, player_name):
+        """Remove a player by name."""
+        for player in self.players:
+            if player.name == player_name:
+                self.players.remove(player)
+                return
+        raise InvalidClubData("Player is not in this club.")
 
     def get_name(self):
         return self.name
@@ -220,3 +149,9 @@ class club:
 
     def get_European_titles(self):
         return self.European_titles
+
+    def __str__(self):
+        return (
+            f"{self.name} | {self.country} | {self.league} | "
+            f"Players: {len(self.players)} | Budget: {self.budget}"
+        )
