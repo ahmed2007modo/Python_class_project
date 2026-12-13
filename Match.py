@@ -1,90 +1,19 @@
-import soccerdata
+"""Football match model and validation helpers."""
 
-class invalid_match_id(Exception):
-    pass
+from datetime import datetime
 
-class invalid_Club(Exception):
-    pass
 
-class invalid_date(Exception):
-    pass
+class InvalidMatchData(ValueError):
+    """Raised when match information is invalid."""
 
-class invalid_goals(Exception):
-    pass
 
-class invalid_competitions(Exception):
-    pass
+class Match:
+    """Represent a football match and its result."""
 
-def check_id(id):   #first letter should be always letter and the id must contain both letters and numbers and it has always fixed length of 9 characters
-    checking_number = False
-    checking_letter = False
-
-    for i in id:
-        if "0" <= i <= "9":
-            checking_number = True
-
-        if ("a" <= i.lower() <= "z"):
-            checking_letter = True
-
-    if not ("a" <= id[0].lower() <= "z") or checking_number is False or checking_letter is False or len(id) != 9:
-        return False
-    else:
-        return True
-
-def check_club(Club):
-    All_Clubs = []
-    for club in soccerdata.sofifa():
-        All_Clubs.append(club)
-    if Club in All_Clubs:
-        return True 
-    else: 
-        return False
-
-    
-def check_date(date):
-
-        if not isinstance(date, str):
-            return False
-
-        date = date.split(".")
-
-        if len(date) != 3:
-            return False
-
-        if not date[0].isdigit() or not date[1].isdigit() or not date[2].isdigit():
-            return False
-
-        day = int(date[0])
-        month = int(date[1])
-        year = int(date[2])
-
-        if day < 1 or day > 31:
-            return False
-        elif month < 1 or month > 12:
-            return False
-        elif year < 1850 or year > 2100:
-            return False
-        else:
-            return True
-        
-def check_goals(goals):
-    if isinstance(goals, int) and  not isinstance(goals, bool) and goals >= 0:
-        return True
-    else:
-        return False
-
-def check_competition(competition):
-    All_competiton = ["Champions_league", "Europa League", "Confrence League"]
-    for league in soccerdata.SoFIFA.available_leagues():
-        All_competiton.append(league.lower())
-
-    if competition.lower() in All_competiton:
-        return True
-    else:
-        return False
-
-class match:
-    def __init__(self, match_id, home_club, away_club, match_date, home_goals, away_goals, competition):
+    def __init__(
+        self, match_id, home_club, away_club, match_date,
+        home_goals, away_goals, competition
+    ):
         self.set_match_id(match_id)
         self.set_home_club(home_club)
         self.set_away_club(away_club)
@@ -93,47 +22,54 @@ class match:
         self.set_away_goals(away_goals)
         self.set_competition(competition)
 
+    @staticmethod
+    def _valid_text(value):
+        return isinstance(value, str) and bool(value.strip())
+
+    @staticmethod
+    def _valid_goals(value):
+        return isinstance(value, int) and not isinstance(value, bool) and value >= 0
+
     def set_match_id(self, match_id):
-        if check_id(match_id) is True:
-            self.match_id = match_id
-        else:
-            raise invalid_match_id("""This match_ID is not available""")
+        if not isinstance(match_id, str) or len(match_id) != 9:
+            raise InvalidMatchData("Match ID must contain exactly 9 characters.")
+        if not match_id[0].isalpha() or not any(char.isdigit() for char in match_id):
+            raise InvalidMatchData("Match ID must start with a letter and contain digits.")
+        self.match_id = match_id
 
     def set_home_club(self, home_club):
-        if check_club(home_club) is True:
-            self.home_club = home_club
-        else:
-            raise invalid_Club("""this club is not available""")
-        
+        if not self._valid_text(home_club):
+            raise InvalidMatchData("Home club cannot be empty.")
+        self.home_club = home_club.strip()
+
     def set_away_club(self, away_club):
-        if check_club(away_club) is True:
-            self.away_club = away_club
-        else:
-            raise invalid_Club("""this club is not available""")
+        if not self._valid_text(away_club):
+            raise InvalidMatchData("Away club cannot be empty.")
+        self.away_club = away_club.strip()
 
     def set_match_date(self, match_date):
-        if check_date(match_date) is True:
-            self.match_date = match_date
-        else:
-            raise invalid_date("""Invalid date format""")
-    
+        if not isinstance(match_date, str):
+            raise InvalidMatchData("Match date must be text in DD.MM.YYYY format.")
+        try:
+            datetime.strptime(match_date, "%d.%m.%Y")
+        except ValueError as error:
+            raise InvalidMatchData("Invalid date. Use a real date in DD.MM.YYYY format.") from error
+        self.match_date = match_date
+
     def set_home_goals(self, home_goals):
-        if check_goals(home_goals) is True:
-            self.home_goals = home_goals
-        else:
-            raise invalid_goals("""The goals format is not True""")
+        if not self._valid_goals(home_goals):
+            raise InvalidMatchData("Home goals must be a non-negative integer.")
+        self.home_goals = home_goals
 
     def set_away_goals(self, away_goals):
-        if check_goals(away_goals) is True:
-            self.away_goals = away_goals
-        else:
-            raise invalid_goals("""The goals format is not True""")
+        if not self._valid_goals(away_goals):
+            raise InvalidMatchData("Away goals must be a non-negative integer.")
+        self.away_goals = away_goals
 
     def set_competition(self, competition):
-        if check_competition(competition) is True:
-            self.competition = competition
-        else:
-            raise invalid_competitions("""this competition is not available""")
+        if not self._valid_text(competition):
+            raise InvalidMatchData("Competition cannot be empty.")
+        self.competition = competition.strip()
 
     def get_match_id(self):
         return self.match_id
@@ -155,3 +91,10 @@ class match:
 
     def get_competition(self):
         return self.competition
+
+    def __str__(self):
+        return (
+            f"{self.match_id}: {self.home_club} {self.home_goals}-"
+            f"{self.away_goals} {self.away_club} | {self.match_date} | "
+            f"{self.competition}"
+        )
